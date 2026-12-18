@@ -1,0 +1,1479 @@
+<!DOCTYPE html>
+<html lang="ru">
+  <head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="theme-color" content="#172f26">
+    <meta
+      name="description"
+      content="Зоопарк «Дикий берег». Познакомьтесь с нашими животными, выберите экскурсию и посмотрите расписание кормлений.">
+
+    <title>Дикий берег · Макет</title>
+
+    <link rel="stylesheet" href="./layout.css">
+  </head>
+  <body>
+    <div id="root">
+      <div class="hero" id="top">
+        <video loop="" playsinline="" poster="../public/images/forest.webp" aria-hidden="true"></video>
+        <header class="navbar expanded">
+          <div class="wrap nav-row">
+            <a class="logo" href="#top" aria-label="Зоопарк «Дикий берег», в начало"
+              ><svg aria-hidden="true" width="50" height="50" viewBox="0 0 56 56" fill="currentColor">
+                <g transform="rotate(-14 28 28)">
+                  <ellipse cx="11" cy="23" rx="5" ry="7.6" transform="rotate(-25 11 23)"></ellipse>
+                  <ellipse cx="22" cy="14" rx="5.2" ry="8" transform="rotate(-9 22 14)"></ellipse>
+                  <ellipse cx="35" cy="14" rx="5.2" ry="8" transform="rotate(10 35 14)"></ellipse>
+                  <ellipse cx="45" cy="24" rx="5" ry="7.6" transform="rotate(26 45 24)"></ellipse>
+                  <path
+                    d="M28 24C36 24 38 31 43 36C50 45 41 52 32 48Q28 46 24 48C13 52 6 45 13 36C18 31 20 24 28 24"
+                  ></path>
+                </g></svg
+              ><span>Дикий берег<small>Зоопарк</small></span></a
+            >
+            <nav aria-label="Главное меню" id="navigation">
+              <div class="drop">
+                <button aria-expanded="false" type="button">
+                  О зоопарке<svg
+                    width="16"
+                    height="16"
+                    viewBox="0 0 24 24"
+                    fill="none"
+                    aria-hidden="true"
+                    stroke="currentColor"
+                    stroke-width="1.8"
+                    stroke-linecap="round"
+                    stroke-linejoin="round"
+                  >
+                    <path d="m6 9 6 6 6-6"></path>
+                  </svg>
+                </button>
+                <div class="dropdown">
+                  <div>
+                    <a href="#about">Наш парк</a><a href="#team">Команда</a><a href="#reviews">Отзывы</a
+                    ><a href="#partners">Партнёры</a>
+                  </div>
+                </div>
+              </div>
+              <a href="#animals">Животные</a>
+              <div class="drop">
+                <button aria-expanded="true" type="button">
+                  Посетителям<svg
+                    width="16"
+                    height="16"
+                    viewBox="0 0 24 24"
+                    fill="none"
+                    aria-hidden="true"
+                    stroke="currentColor"
+                    stroke-width="1.8"
+                    stroke-linecap="round"
+                    stroke-linejoin="round"
+                  >
+                    <path d="m6 9 6 6 6-6"></path>
+                  </svg>
+                </button>
+                <div class="dropdown">
+                  <div>
+                    <a href="#tickets">Билеты и цены</a><a href="#map">Карта зоопарка</a
+                    ><a href="#feeding">Кормления</a><a href="#rules">Правила</a
+                    ><a href="#faq">Частые вопросы</a>
+                  </div>
+                </div>
+              </div>
+              <a href="#events">События</a><a href="#contacts">Контакты</a
+              ><button type="button" class="button outline">
+                <svg
+                  width="18"
+                  height="18"
+                  viewBox="0 0 24 24"
+                  fill="none"
+                  aria-hidden="true"
+                  stroke="currentColor"
+                  stroke-width="1.8"
+                  stroke-linecap="round"
+                  stroke-linejoin="round"
+                >
+                  <path d="M7 3 3 4c-2 1 0 8 5 13s11 6 12 4l1-4-5-3-2 2c-2-1-5-4-6-6l2-2z"></path></svg
+                >Связь с нами
+              </button>
+            </nav>
+            <a class="button mobile-tickets" href="#tickets"
+              ><svg
+                width="18"
+                height="18"
+                viewBox="0 0 24 24"
+                fill="none"
+                aria-hidden="true"
+                stroke="currentColor"
+                stroke-width="1.8"
+                stroke-linecap="round"
+                stroke-linejoin="round"
+              >
+                <path d="M3 5h18v4a3 3 0 0 0 0 6v4H3v-4a3 3 0 0 0 0-6z M15 5v2m0 4v2m0 4v2"></path></svg
+              >Билеты</a
+            ><button
+              class="hamburger"
+              aria-expanded="true"
+              aria-controls="navigation"
+              aria-label="Закрыть меню"
+              type="button"
+            >
+              <svg
+                width="26"
+                height="26"
+                viewBox="0 0 24 24"
+                fill="none"
+                aria-hidden="true"
+                stroke="currentColor"
+                stroke-width="1.8"
+                stroke-linecap="round"
+                stroke-linejoin="round"
+              >
+                <path d="M5 5l14 14M5 19 19 5"></path>
+              </svg>
+            </button>
+          </div>
+        </header>
+        <div class="wrap hero-inner">
+          <div class="hero-text">
+            <div class="hours">
+              <svg
+                width="20"
+                height="20"
+                viewBox="0 0 24 24"
+                fill="none"
+                aria-hidden="true"
+                stroke="currentColor"
+                stroke-width="1.8"
+                stroke-linecap="round"
+                stroke-linejoin="round"
+              >
+                <path d="M22 12A10 10 0 1 1 2 12a10 10 0 1 1 20 0 M12 6v6l4 2"></path></svg
+              >Ежедневно с 9:00 до 19:00
+            </div>
+            <h1>
+              Ближе к дикой<br><span
+                >природе<svg viewBox="0 0 370 24" aria-hidden="true">
+                  <path d="M4 18Q77 5 170 3T350 9l-17 1 36 5C241 6 151 12 36 21l9-3-43 4 13-4Z"></path>
+                  <path d="M95 19Q250 4 333 16L262 14Q160 15 95 19Z"></path></svg
+              ></span>
+            </h1>
+            <p>Прогуляйтесь по тенистым тропам, загляните к&nbsp;красным пандам и успейте к обеду жирафа.</p>
+            <div class="hero-actions">
+              <a class="button" href="#tickets"
+                ><svg
+                  width="22"
+                  height="22"
+                  viewBox="0 0 24 24"
+                  fill="none"
+                  aria-hidden="true"
+                  stroke="currentColor"
+                  stroke-width="1.8"
+                  stroke-linecap="round"
+                  stroke-linejoin="round"
+                >
+                  <path d="M3 5h18v4a3 3 0 0 0 0 6v4H3v-4a3 3 0 0 0 0-6z M15 5v2m0 4v2m0 4v2"></path></svg
+                >Билеты и цены</a
+              ><a class="button outline" href="#map"
+                ><svg
+                  width="22"
+                  height="22"
+                  viewBox="0 0 24 24"
+                  fill="none"
+                  aria-hidden="true"
+                  stroke="currentColor"
+                  stroke-width="1.8"
+                  stroke-linecap="round"
+                  stroke-linejoin="round"
+                >
+                  <path d="m2 5 7-3 6 3 7-3v17l-7 3-6-3-7 3z M9 2v17m6-14v17"></path></svg
+                >Карта зоопарка</a
+              >
+            </div>
+          </div>
+          <div class="video-controls">
+            <button type="button" class="species">Амурский тигр<em>Panthera tigris altaica</em></button
+            ><button type="button" class="circle" aria-label="Включить видео">
+              <svg
+                width="20"
+                height="20"
+                viewBox="0 0 24 24"
+                fill="none"
+                aria-hidden="true"
+                stroke="currentColor"
+                stroke-width="1.8"
+                stroke-linecap="round"
+                stroke-linejoin="round"
+              >
+                <path d="M7 5v14l11-7z"></path>
+              </svg>
+            </button>
+          </div>
+        </div>
+      </div>
+      <main>
+        <section class="wrap section animals" id="animals">
+          <div class="animals-heading">
+            <h2>
+              Наши животные<svg viewBox="0 0 44 42" aria-hidden="true">
+                <path
+                  d="M3 21Q2 10 7 2Q12-1 10 6L6 21Q4 24 3 21M14 28Q13 26 26 11Q34 4 32 12L18 28Q15 30 14 28M22 36Q30 31 41 31Q44 34 39 36L22 40Q20 39 22 36"
+                ></path>
+              </svg>
+            </h2>
+            <button type="button" class="text-link" aria-expanded="false">Все животные</button>
+            <div class="arrows">
+              <button type="button" class="circle" aria-label="Предыдущие животные">
+                <svg
+                  width="22"
+                  height="22"
+                  viewBox="0 0 24 24"
+                  fill="none"
+                  aria-hidden="true"
+                  stroke="currentColor"
+                  stroke-width="1.8"
+                  stroke-linecap="round"
+                  stroke-linejoin="round"
+                >
+                  <path d="m14 6-6 6 6 6"></path>
+                </svg></button
+              ><button type="button" class="circle" aria-label="Следующие животные">
+                <svg
+                  width="22"
+                  height="22"
+                  viewBox="0 0 24 24"
+                  fill="none"
+                  aria-hidden="true"
+                  stroke="currentColor"
+                  stroke-width="1.8"
+                  stroke-linecap="round"
+                  stroke-linejoin="round"
+                >
+                  <path d="m10 6 6 6-6 6"></path>
+                </svg>
+              </button>
+            </div>
+          </div>
+          <div class="animal-list">
+            <button class="animal" type="button">
+              <img src="../public/images/panda.webp" alt=""><span
+                >Красная панда<small>Горные леса Азии</small></span
+              ></button
+            ><button class="animal" type="button">
+              <img src="../public/images/giraffe.webp" alt=""><span
+                >Жираф<small>Африка</small></span
+              ></button
+            ><button class="animal" type="button">
+              <img src="../public/images/macaw.webp" alt=""><span
+                >Сине-жёлтый ара<small>Южная Америка</small></span
+              ></button
+            ><button class="animal" type="button">
+              <img src="../public/images/meerkat.webp" alt=""><span
+                >Сурикат<small>Юг Африки</small></span
+              ></button
+            ><button class="animal" type="button">
+              <img src="../public/images/tiger.webp" alt=""><span
+                >Амурский тигр<small>Дальний Восток</small></span
+              ></button
+            ><button class="animal" type="button">
+              <img src="../public/images/capybara.webp" alt=""><span
+                >Капибара<small>Южная Америка</small></span
+              ></button
+            ><button class="animal" type="button">
+              <img src="../public/images/flamingo.webp" alt=""><span
+                >Фламинго<small>Центральная Америка</small></span
+              ></button
+            ><button class="animal" type="button">
+              <img src="../public/images/lemur.webp" alt=""><span
+                >Кошачий лемур<small>Мадагаскар</small></span
+              >
+            </button>
+          </div>
+        </section>
+        <section class="wrap section" id="about">
+          <div class="about">
+            <div>
+              <h2>На берегу лесного озера</h2>
+              <p>
+                Когда-то здесь была маленькая станция юннатов. В старом домике у воды до сих пор собирается
+                кружок, а вокруг озера вырос «Дикий берег».
+              </p>
+              <p>
+                Петля дорожек ведёт через четыре зоны. Выйдите к озеру утром, пока фламинго бродят у самого
+                мостика. До обеда как раз хватит времени обойти весь парк.
+              </p>
+            </div>
+            <img src="../public/images/zoo.webp" alt="Дорожка вдоль берега озера" loading="lazy">
+          </div>
+          <dl class="facts">
+            <div>
+              <dt>год открытия</dt>
+              <dd>2008</dd>
+            </div>
+            <div>
+              <dt>территория</dt>
+              <dd>12 га</dd>
+            </div>
+            <div>
+              <dt>зоны парка</dt>
+              <dd>4</dd>
+            </div>
+            <div>
+              <dt>длина маршрута</dt>
+              <dd>2 км</dd>
+            </div>
+            <div>
+              <dt>открытых кормления</dt>
+              <dd>3</dd>
+            </div>
+            <div>
+              <dt>на прогулку</dt>
+              <dd>2 ч</dd>
+            </div>
+          </dl>
+          <ul class="amenities">
+            <li>
+              <svg
+                width="32"
+                height="32"
+                viewBox="0 0 24 24"
+                fill="none"
+                aria-hidden="true"
+                stroke="currentColor"
+                stroke-width="1.8"
+                stroke-linecap="round"
+                stroke-linejoin="round"
+              >
+                <path
+                  d="M2 8h15v6a6 6 0 0 1-6 6H8a6 6 0 0 1-6-6z M17 9h2a3 3 0 0 1 0 6h-2 M6 2v2m4-2v2m4-2v2"
+                ></path></svg
+              >Кафе у пруда
+            </li>
+            <li>
+              <svg
+                width="32"
+                height="32"
+                viewBox="0 0 24 24"
+                fill="none"
+                aria-hidden="true"
+                stroke="currentColor"
+                stroke-width="1.8"
+                stroke-linecap="round"
+                stroke-linejoin="round"
+              >
+                <path d="m12 2 7 9h-3l5 7H3l5-7H5z M12 18v4"></path></svg
+              >Дорожки в тени
+            </li>
+            <li>
+              <svg
+                width="32"
+                height="32"
+                viewBox="0 0 24 24"
+                fill="none"
+                aria-hidden="true"
+                stroke="currentColor"
+                stroke-width="1.8"
+                stroke-linecap="round"
+                stroke-linejoin="round"
+              >
+                <path d="M12 2c-1 2-7 8-7 13a7 7 0 1 0 14 0c0-5-6-11-7-13 M9 14q0 3 3 4"></path></svg
+              >Питьевые фонтанчики
+            </li>
+            <li>
+              <svg
+                width="32"
+                height="32"
+                viewBox="0 0 24 24"
+                fill="none"
+                aria-hidden="true"
+                stroke="currentColor"
+                stroke-width="1.8"
+                stroke-linecap="round"
+                stroke-linejoin="round"
+              >
+                <path d="M8 3h8v5h5v8h-5v5H8v-5H3V8h5z"></path></svg
+              >Медпункт у входа
+            </li>
+            <li>
+              <svg
+                width="32"
+                height="32"
+                viewBox="0 0 24 24"
+                fill="none"
+                aria-hidden="true"
+                stroke="currentColor"
+                stroke-width="1.8"
+                stroke-linecap="round"
+                stroke-linejoin="round"
+              >
+                <path d="M3 14h18v4H3z M5 18v3m14-3v3M5 5h14v6H5z M7 11v3m10-3v3"></path></svg
+              >Места для отдыха
+            </li>
+            <li>
+              <svg
+                width="32"
+                height="32"
+                viewBox="0 0 24 24"
+                fill="none"
+                aria-hidden="true"
+                stroke="currentColor"
+                stroke-width="1.8"
+                stroke-linecap="round"
+                stroke-linejoin="round"
+              >
+                <path d="M2 10h20l-4 10H6z M6 10l5-7m7 7-5-7 M10 14v2m4-2v2"></path></svg
+              >Магазин сувениров
+            </li>
+            <li>
+              <svg
+                width="32"
+                height="32"
+                viewBox="0 0 24 24"
+                fill="none"
+                aria-hidden="true"
+                stroke="currentColor"
+                stroke-width="1.8"
+                stroke-linecap="round"
+                stroke-linejoin="round"
+              >
+                <path d="M2 5q5-2 10 1 5-3 10-1v15q-5-2-10 1-5-3-10-1z M12 6v15"></path></svg
+              >Детская библиотека
+            </li>
+            <li>
+              <svg
+                width="32"
+                height="32"
+                viewBox="0 0 24 24"
+                fill="none"
+                aria-hidden="true"
+                stroke="currentColor"
+                stroke-width="1.8"
+                stroke-linecap="round"
+                stroke-linejoin="round"
+              >
+                <path d="m2 5 7-3 6 3 7-3v17l-7 3-6-3-7 3z M9 2v17m6-14v17"></path></svg
+              >Схемы на развилках
+            </li>
+          </ul>
+        </section>
+        <section id="map" class="map section">
+          <div class="wrap map-layout">
+            <div class="map-copy">
+              <h2>Карта зоопарка</h2>
+              <p>Выберите зону на схеме или в списке.</p>
+              <div class="map-tabs">
+                <button type="button" aria-pressed="true">1. Бамбуковая роща</button
+                ><button type="button" aria-pressed="false">2. Саванна</button
+                ><button type="button" aria-pressed="false">3. Тропики</button
+                ><button type="button" aria-pressed="false">4. У воды</button>
+              </div>
+              <div aria-live="polite">
+                <p>От входа сверните налево за деревянным мостом. С площадки у ручья видно оба вольера.</p>
+                <div class="map-links">
+                  <button class="text-link" type="button">Красная панда</button
+                  ><button class="text-link" type="button">Амурский тигр</button>
+                </div>
+              </div>
+            </div>
+            <div class="park">
+              <img
+                src="../public/map.svg"
+                alt="План парка с дорожкой вокруг пруда. Вход снизу."
+                loading="lazy"><button
+                type="button"
+                aria-label="Бамбуковая роща"
+                aria-pressed="true"
+                style="left: 25%; top: 28%"
+              >
+                1</button
+              ><button type="button" aria-label="Саванна" aria-pressed="false" style="left: 73%; top: 25%">
+                2</button
+              ><button type="button" aria-label="Тропики" aria-pressed="false" style="left: 76%; top: 68%">
+                3</button
+              ><button type="button" aria-label="У воды" aria-pressed="false" style="left: 29%; top: 67%">
+                4</button
+              ><strong>Вход</strong>
+            </div>
+          </div>
+        </section>
+        <section id="tickets" class="section wrap">
+          <h2>Билеты и цены</h2>
+          <p class="intro">В кассе с 9:00 до 18:00. Детям до 4 лет вход бесплатный.</p>
+          <div class="three-col tickets">
+            <div class="ticket">
+              <svg
+                width="32"
+                height="32"
+                viewBox="0 0 24 24"
+                fill="none"
+                aria-hidden="true"
+                stroke="currentColor"
+                stroke-width="1.8"
+                stroke-linecap="round"
+                stroke-linejoin="round"
+              >
+                <path d="M3 5h18v4a3 3 0 0 0 0 6v4H3v-4a3 3 0 0 0 0-6z M15 5v2m0 4v2m0 4v2"></path>
+              </svg>
+              <h3>Детский</h3>
+              <strong>350 ₽</strong>
+              <p>С 4 до 13 лет включительно</p>
+              <p>В сопровождении взрослого</p>
+              <div class="counter">
+                <button class="circle" type="button" aria-label="Убрать билет «Детский»" disabled="">
+                  <svg
+                    width="18"
+                    height="18"
+                    viewBox="0 0 24 24"
+                    fill="none"
+                    aria-hidden="true"
+                    stroke="currentColor"
+                    stroke-width="1.8"
+                    stroke-linecap="round"
+                    stroke-linejoin="round"
+                  >
+                    <path d="M4 12h16"></path>
+                  </svg></button
+                ><output aria-label="Детский">0</output
+                ><button class="circle" type="button" aria-label="Добавить билет «Детский»">
+                  <svg
+                    width="18"
+                    height="18"
+                    viewBox="0 0 24 24"
+                    fill="none"
+                    aria-hidden="true"
+                    stroke="currentColor"
+                    stroke-width="1.8"
+                    stroke-linecap="round"
+                    stroke-linejoin="round"
+                  >
+                    <path d="M4 12h16m-8-8v16"></path>
+                  </svg>
+                </button>
+              </div>
+            </div>
+            <div class="ticket">
+              <svg
+                width="32"
+                height="32"
+                viewBox="0 0 24 24"
+                fill="none"
+                aria-hidden="true"
+                stroke="currentColor"
+                stroke-width="1.8"
+                stroke-linecap="round"
+                stroke-linejoin="round"
+              >
+                <path d="M3 5h18v4a3 3 0 0 0 0 6v4H3v-4a3 3 0 0 0 0-6z M15 5v2m0 4v2m0 4v2"></path>
+              </svg>
+              <h3>Взрослый</h3>
+              <strong>650 ₽</strong>
+              <p>Для гостей от 14 лет</p>
+              <p>Все открытые павильоны</p>
+              <div class="counter">
+                <button class="circle" type="button" aria-label="Убрать билет «Взрослый»" disabled="">
+                  <svg
+                    width="18"
+                    height="18"
+                    viewBox="0 0 24 24"
+                    fill="none"
+                    aria-hidden="true"
+                    stroke="currentColor"
+                    stroke-width="1.8"
+                    stroke-linecap="round"
+                    stroke-linejoin="round"
+                  >
+                    <path d="M4 12h16"></path>
+                  </svg></button
+                ><output aria-label="Взрослый">0</output
+                ><button class="circle" type="button" aria-label="Добавить билет «Взрослый»">
+                  <svg
+                    width="18"
+                    height="18"
+                    viewBox="0 0 24 24"
+                    fill="none"
+                    aria-hidden="true"
+                    stroke="currentColor"
+                    stroke-width="1.8"
+                    stroke-linecap="round"
+                    stroke-linejoin="round"
+                  >
+                    <path d="M4 12h16m-8-8v16"></path>
+                  </svg>
+                </button>
+              </div>
+            </div>
+            <div class="ticket">
+              <svg
+                width="32"
+                height="32"
+                viewBox="0 0 24 24"
+                fill="none"
+                aria-hidden="true"
+                stroke="currentColor"
+                stroke-width="1.8"
+                stroke-linecap="round"
+                stroke-linejoin="round"
+              >
+                <path d="M3 5h18v4a3 3 0 0 0 0 6v4H3v-4a3 3 0 0 0 0-6z M15 5v2m0 4v2m0 4v2"></path>
+              </svg>
+              <h3>Семейный</h3>
+              <strong>1700 ₽</strong>
+              <p>Двое взрослых и двое детей</p>
+              <p>Для детей от 4 до 13 лет</p>
+              <div class="counter">
+                <button class="circle" type="button" aria-label="Убрать билет «Семейный»" disabled="">
+                  <svg
+                    width="18"
+                    height="18"
+                    viewBox="0 0 24 24"
+                    fill="none"
+                    aria-hidden="true"
+                    stroke="currentColor"
+                    stroke-width="1.8"
+                    stroke-linecap="round"
+                    stroke-linejoin="round"
+                  >
+                    <path d="M4 12h16"></path>
+                  </svg></button
+                ><output aria-label="Семейный">0</output
+                ><button class="circle" type="button" aria-label="Добавить билет «Семейный»">
+                  <svg
+                    width="18"
+                    height="18"
+                    viewBox="0 0 24 24"
+                    fill="none"
+                    aria-hidden="true"
+                    stroke="currentColor"
+                    stroke-width="1.8"
+                    stroke-linecap="round"
+                    stroke-linejoin="round"
+                  >
+                    <path d="M4 12h16m-8-8v16"></path>
+                  </svg>
+                </button>
+              </div>
+            </div>
+          </div>
+          <div class="total">
+            <p aria-live="polite">Выберите количество билетов, чтобы рассчитать стоимость.</p>
+            <button class="button dark" type="button">Задать вопрос о билетах</button>
+          </div>
+        </section>
+        <section class="section wrap" id="feeding">
+          <h2>Расписание кормлений</h2>
+          <p class="intro">
+            Каждый день наши сотрудники показывают, чем обедают обитатели парка. Приходите за пять минут до
+            начала, запись не нужна.
+          </p>
+          <div class="three-col meals">
+            <article>
+              <img loading="lazy" src="../public/images/sand.webp" alt="">
+              <div>
+                <time>10:30</time>
+                <h3>Сурикаты</h3>
+                <p>Саванна</p>
+              </div>
+            </article>
+            <article>
+              <img loading="lazy" src="../public/images/feeding.webp" alt="">
+              <div>
+                <time>12:00</time>
+                <h3>Жираф</h3>
+                <p>Саванна</p>
+              </div>
+            </article>
+            <article>
+              <img loading="lazy" src="../public/images/pandas.webp" alt="">
+              <div>
+                <time>15:30</time>
+                <h3>Красные панды</h3>
+                <p>Бамбуковая роща</p>
+              </div>
+            </article>
+          </div>
+        </section>
+        <section id="rules" class="wrap section">
+          <h2 class="section-title">Правила прогулки</h2>
+          <div class="rules">
+            <article>
+              <svg aria-hidden="true" width="28" height="28" viewBox="0 0 56 56" fill="currentColor">
+                <g transform="rotate(-14 28 28)">
+                  <ellipse cx="11" cy="23" rx="5" ry="7.6" transform="rotate(-25 11 23)"></ellipse>
+                  <ellipse cx="22" cy="14" rx="5.2" ry="8" transform="rotate(-9 22 14)"></ellipse>
+                  <ellipse cx="35" cy="14" rx="5.2" ry="8" transform="rotate(10 35 14)"></ellipse>
+                  <ellipse cx="45" cy="24" rx="5" ry="7.6" transform="rotate(26 45 24)"></ellipse>
+                  <path
+                    d="M28 24C36 24 38 31 43 36C50 45 41 52 32 48Q28 46 24 48C13 52 6 45 13 36C18 31 20 24 28 24"
+                  ></path>
+                </g>
+              </svg>
+              <h3>Угощения оставьте себе</h3>
+              <p>У каждого животного свой рацион. Даже дольку яблока лучше оставить в рюкзаке.</p>
+            </article>
+            <article>
+              <svg aria-hidden="true" width="28" height="28" viewBox="0 0 56 56" fill="currentColor">
+                <g transform="rotate(-14 28 28)">
+                  <ellipse cx="11" cy="23" rx="5" ry="7.6" transform="rotate(-25 11 23)"></ellipse>
+                  <ellipse cx="22" cy="14" rx="5.2" ry="8" transform="rotate(-9 22 14)"></ellipse>
+                  <ellipse cx="35" cy="14" rx="5.2" ry="8" transform="rotate(10 35 14)"></ellipse>
+                  <ellipse cx="45" cy="24" rx="5" ry="7.6" transform="rotate(26 45 24)"></ellipse>
+                  <path
+                    d="M28 24C36 24 38 31 43 36C50 45 41 52 32 48Q28 46 24 48C13 52 6 45 13 36C18 31 20 24 28 24"
+                  ></path>
+                </g>
+              </svg>
+              <h3>Отключите вспышку</h3>
+              <p>У стекла поднесите камеру ближе к поверхности. Так на снимке будет меньше бликов.</p>
+            </article>
+            <article>
+              <svg aria-hidden="true" width="28" height="28" viewBox="0 0 56 56" fill="currentColor">
+                <g transform="rotate(-14 28 28)">
+                  <ellipse cx="11" cy="23" rx="5" ry="7.6" transform="rotate(-25 11 23)"></ellipse>
+                  <ellipse cx="22" cy="14" rx="5.2" ry="8" transform="rotate(-9 22 14)"></ellipse>
+                  <ellipse cx="35" cy="14" rx="5.2" ry="8" transform="rotate(10 35 14)"></ellipse>
+                  <ellipse cx="45" cy="24" rx="5" ry="7.6" transform="rotate(26 45 24)"></ellipse>
+                  <path
+                    d="M28 24C36 24 38 31 43 36C50 45 41 52 32 48Q28 46 24 48C13 52 6 45 13 36C18 31 20 24 28 24"
+                  ></path>
+                </g>
+              </svg>
+              <h3>Говорите потише</h3>
+              <p>Если зверёк спрятался, загляните к нему позже. Хлопать и стучать по стеклу нельзя.</p>
+            </article>
+            <article>
+              <svg aria-hidden="true" width="28" height="28" viewBox="0 0 56 56" fill="currentColor">
+                <g transform="rotate(-14 28 28)">
+                  <ellipse cx="11" cy="23" rx="5" ry="7.6" transform="rotate(-25 11 23)"></ellipse>
+                  <ellipse cx="22" cy="14" rx="5.2" ry="8" transform="rotate(-9 22 14)"></ellipse>
+                  <ellipse cx="35" cy="14" rx="5.2" ry="8" transform="rotate(10 35 14)"></ellipse>
+                  <ellipse cx="45" cy="24" rx="5" ry="7.6" transform="rotate(26 45 24)"></ellipse>
+                  <path
+                    d="M28 24C36 24 38 31 43 36C50 45 41 52 32 48Q28 46 24 48C13 52 6 45 13 36C18 31 20 24 28 24"
+                  ></path>
+                </g>
+              </svg>
+              <h3>Оставайтесь за оградой</h3>
+              <p>Наблюдайте с площадки. Не протягивайте руки или телефон сквозь решётку.</p>
+            </article>
+            <article>
+              <svg aria-hidden="true" width="28" height="28" viewBox="0 0 56 56" fill="currentColor">
+                <g transform="rotate(-14 28 28)">
+                  <ellipse cx="11" cy="23" rx="5" ry="7.6" transform="rotate(-25 11 23)"></ellipse>
+                  <ellipse cx="22" cy="14" rx="5.2" ry="8" transform="rotate(-9 22 14)"></ellipse>
+                  <ellipse cx="35" cy="14" rx="5.2" ry="8" transform="rotate(10 35 14)"></ellipse>
+                  <ellipse cx="45" cy="24" rx="5" ry="7.6" transform="rotate(26 45 24)"></ellipse>
+                  <path
+                    d="M28 24C36 24 38 31 43 36C50 45 41 52 32 48Q28 46 24 48C13 52 6 45 13 36C18 31 20 24 28 24"
+                  ></path>
+                </g>
+              </svg>
+              <h3>Будьте рядом с детьми</h3>
+              <p>Детям до 14 лет нужен взрослый. Не сажайте ребёнка на ограждение вольера.</p>
+            </article>
+            <article>
+              <svg aria-hidden="true" width="28" height="28" viewBox="0 0 56 56" fill="currentColor">
+                <g transform="rotate(-14 28 28)">
+                  <ellipse cx="11" cy="23" rx="5" ry="7.6" transform="rotate(-25 11 23)"></ellipse>
+                  <ellipse cx="22" cy="14" rx="5.2" ry="8" transform="rotate(-9 22 14)"></ellipse>
+                  <ellipse cx="35" cy="14" rx="5.2" ry="8" transform="rotate(10 35 14)"></ellipse>
+                  <ellipse cx="45" cy="24" rx="5" ry="7.6" transform="rotate(26 45 24)"></ellipse>
+                  <path
+                    d="M28 24C36 24 38 31 43 36C50 45 41 52 32 48Q28 46 24 48C13 52 6 45 13 36C18 31 20 24 28 24"
+                  ></path>
+                </g>
+              </svg>
+              <h3>Самокат оставьте у входа</h3>
+              <p>Велосипед и самокат можно пристегнуть на стоянке у главных ворот.</p>
+            </article>
+            <article>
+              <svg aria-hidden="true" width="28" height="28" viewBox="0 0 56 56" fill="currentColor">
+                <g transform="rotate(-14 28 28)">
+                  <ellipse cx="11" cy="23" rx="5" ry="7.6" transform="rotate(-25 11 23)"></ellipse>
+                  <ellipse cx="22" cy="14" rx="5.2" ry="8" transform="rotate(-9 22 14)"></ellipse>
+                  <ellipse cx="35" cy="14" rx="5.2" ry="8" transform="rotate(10 35 14)"></ellipse>
+                  <ellipse cx="45" cy="24" rx="5" ry="7.6" transform="rotate(26 45 24)"></ellipse>
+                  <path
+                    d="M28 24C36 24 38 31 43 36C50 45 41 52 32 48Q28 46 24 48C13 52 6 45 13 36C18 31 20 24 28 24"
+                  ></path>
+                </g>
+              </svg>
+              <h3>Гуляйте без питомцев</h3>
+              <p>Домашних животных в парк не пускают. Собака-проводник может пройти с хозяином.</p>
+            </article>
+            <article>
+              <svg aria-hidden="true" width="28" height="28" viewBox="0 0 56 56" fill="currentColor">
+                <g transform="rotate(-14 28 28)">
+                  <ellipse cx="11" cy="23" rx="5" ry="7.6" transform="rotate(-25 11 23)"></ellipse>
+                  <ellipse cx="22" cy="14" rx="5.2" ry="8" transform="rotate(-9 22 14)"></ellipse>
+                  <ellipse cx="35" cy="14" rx="5.2" ry="8" transform="rotate(10 35 14)"></ellipse>
+                  <ellipse cx="45" cy="24" rx="5" ry="7.6" transform="rotate(26 45 24)"></ellipse>
+                  <path
+                    d="M28 24C36 24 38 31 43 36C50 45 41 52 32 48Q28 46 24 48C13 52 6 45 13 36C18 31 20 24 28 24"
+                  ></path>
+                </g>
+              </svg>
+              <h3>Берегите парк</h3>
+              <p>На развилках есть урны для мусора. Ветки и цветы оставьте расти на своих местах.</p>
+            </article>
+          </div>
+        </section>
+        <section class="section wrap" id="team">
+          <h2 class="section-title">Команда зоопарка</h2>
+          <div class="people">
+            <figure>
+              <img src="../public/images/team-0.webp" loading="lazy" alt="">
+              <figcaption><strong>Аня Колесова</strong>Кипер тропического павильона</figcaption>
+            </figure>
+            <figure>
+              <img src="../public/images/team-1.webp" loading="lazy" alt="">
+              <figcaption><strong>Илья Савин</strong>Ветеринарный врач</figcaption>
+            </figure>
+            <figure>
+              <img src="../public/images/team-2.webp" loading="lazy" alt="">
+              <figcaption><strong>Ольга Зуева</strong>Орнитолог</figcaption>
+            </figure>
+            <figure>
+              <img src="../public/images/team-3.webp" loading="lazy" alt="">
+              <figcaption><strong>Денис Лосев</strong>Кипер саванны</figcaption>
+            </figure>
+            <figure>
+              <img src="../public/images/team-4.webp" loading="lazy" alt="">
+              <figcaption><strong>Вера Тихонова</strong>Экскурсовод</figcaption>
+            </figure>
+          </div>
+          <button type="button" class="button outline team-button" aria-expanded="false">Вся команда</button>
+        </section>
+        <section class="section wrap" id="events">
+          <h2>События недели</h2>
+          <p class="intro">
+            Прогулки и занятия входят в стоимость входного билета. Расписание повторяется каждую неделю.
+          </p>
+          <div class="events">
+            <button type="button">
+              <img src="../public/images/keeper.webp" loading="lazy" alt=""><span>Суббота, 9:30</span
+              ><strong>Утро с кипером</strong></button
+            ><button type="button">
+              <img src="../public/images/pond.webp" loading="lazy" alt=""><span>Воскресенье, 11:00</span
+              ><strong>Кого видно с мостика?</strong></button
+            ><button type="button">
+              <img src="../public/images/sand.webp" loading="lazy" alt=""><span>Среда, 14:30</span
+              ><strong>Следы на песке</strong></button
+            ><button type="button">
+              <img src="../public/images/pandas.webp" loading="lazy" alt=""><span>Пятница, 15:30</span
+              ><strong>Обед в бамбуковой роще</strong></button
+            ><button type="button">
+              <img src="../public/images/zoo.webp" loading="lazy" alt=""><span>Четверг, 17:30</span
+              ><strong>Вечерняя прогулка</strong>
+            </button>
+          </div>
+        </section>
+        <section class="section review-section" id="reviews" aria-label="Отзывы">
+          <div class="wrap">
+            <h2>Из гостевой книги</h2>
+            <div class="reviews">
+              <figure aria-live="polite">
+                <blockquote>
+                  «Пришли посмотреть на тигра, а больше всего времени провели у сурикатов. Сын так хотел
+                  дождаться, когда сменится часовой, что пришлось пропустить обед. Зато как раз успели к
+                  жирафу!»
+                </blockquote>
+                <figcaption><strong>Лена</strong> · Семейная прогулка</figcaption>
+              </figure>
+              <div class="arrows">
+                <button type="button" aria-label="Предыдущий отзыв" class="circle">
+                  <svg
+                    width="22"
+                    height="22"
+                    viewBox="0 0 24 24"
+                    fill="none"
+                    aria-hidden="true"
+                    stroke="currentColor"
+                    stroke-width="1.8"
+                    stroke-linecap="round"
+                    stroke-linejoin="round"
+                  >
+                    <path d="m14 6-6 6 6 6"></path>
+                  </svg></button
+                >1 / 4<button type="button" aria-label="Следующий отзыв" class="circle">
+                  <svg
+                    width="22"
+                    height="22"
+                    viewBox="0 0 24 24"
+                    fill="none"
+                    aria-hidden="true"
+                    stroke="currentColor"
+                    stroke-width="1.8"
+                    stroke-linecap="round"
+                    stroke-linejoin="round"
+                  >
+                    <path d="m10 6 6 6-6 6"></path>
+                  </svg>
+                </button>
+              </div>
+            </div>
+          </div>
+        </section>
+        <section class="section wrap" id="partners">
+          <h2 class="section-title">Партнёры парка</h2>
+          <ul class="partners">
+            <li>
+              <svg
+                width="36"
+                height="36"
+                viewBox="0 0 24 24"
+                fill="none"
+                aria-hidden="true"
+                stroke="currentColor"
+                stroke-width="1.8"
+                stroke-linecap="round"
+                stroke-linejoin="round"
+              >
+                <path d="M20 3C18 5 6 2 4 12c-2 9 11 12 15 4 2-4 2-9 1-13z M3 22l12-12"></path></svg
+              >Зелёный лист
+            </li>
+            <li>
+              <svg
+                width="36"
+                height="36"
+                viewBox="0 0 24 24"
+                fill="none"
+                aria-hidden="true"
+                stroke="currentColor"
+                stroke-width="1.8"
+                stroke-linecap="round"
+                stroke-linejoin="round"
+              >
+                <path
+                  d="M17 12a5 5 0 1 0-10 0 5 5 0 1 0 10 0 M12 2v2m0 16v2M2 12h2m16 0h2M5 5l1 1m12 12 1 1M5 19l1-1M18 6l1-1"
+                ></path></svg
+              >На поляне
+            </li>
+            <li>
+              <svg
+                width="36"
+                height="36"
+                viewBox="0 0 24 24"
+                fill="none"
+                aria-hidden="true"
+                stroke="currentColor"
+                stroke-width="1.8"
+                stroke-linecap="round"
+                stroke-linejoin="round"
+              >
+                <path d="M2 5q5-2 10 1 5-3 10-1v15q-5-2-10 1-5-3-10-1z M12 6v15"></path></svg
+              >Юный натуралист
+            </li>
+            <li>
+              <svg
+                width="36"
+                height="36"
+                viewBox="0 0 24 24"
+                fill="none"
+                aria-hidden="true"
+                stroke="currentColor"
+                stroke-width="1.8"
+                stroke-linecap="round"
+                stroke-linejoin="round"
+              >
+                <path d="M2 7h5l2-3h6l2 3h5v13H2z M16 13a4 4 0 1 1-8 0 4 4 0 0 1 8 0"></path></svg
+              >Фотокружок «Сойка»
+            </li>
+            <li>
+              <svg
+                width="36"
+                height="36"
+                viewBox="0 0 24 24"
+                fill="none"
+                aria-hidden="true"
+                stroke="currentColor"
+                stroke-width="1.8"
+                stroke-linecap="round"
+                stroke-linejoin="round"
+              >
+                <path d="m12 2 7 9h-3l5 7H3l5-7H5z M12 18v4"></path></svg
+              >Лесная школа
+            </li>
+            <li>
+              <svg
+                width="36"
+                height="36"
+                viewBox="0 0 24 24"
+                fill="none"
+                aria-hidden="true"
+                stroke="currentColor"
+                stroke-width="1.8"
+                stroke-linecap="round"
+                stroke-linejoin="round"
+              >
+                <path d="M12 2c-1 2-7 8-7 13a7 7 0 1 0 14 0c0-5-6-11-7-13 M9 14q0 3 3 4"></path></svg
+              >Чистый пруд
+            </li>
+            <li>
+              <svg
+                width="36"
+                height="36"
+                viewBox="0 0 24 24"
+                fill="none"
+                aria-hidden="true"
+                stroke="currentColor"
+                stroke-width="1.8"
+                stroke-linecap="round"
+                stroke-linejoin="round"
+              >
+                <path d="M3 14h18v4H3z M5 18v3m14-3v3M5 5h14v6H5z M7 11v3m10-3v3"></path></svg
+              >Мастерская у озера
+            </li>
+            <li>
+              <svg
+                width="36"
+                height="36"
+                viewBox="0 0 24 24"
+                fill="none"
+                aria-hidden="true"
+                stroke="currentColor"
+                stroke-width="1.8"
+                stroke-linecap="round"
+                stroke-linejoin="round"
+              >
+                <path d="m2 5 7-3 6 3 7-3v17l-7 3-6-3-7 3z M9 2v17m6-14v17"></path></svg
+              >Бюро прогулок
+            </li>
+          </ul>
+        </section>
+        <section id="faq" class="section wrap faq">
+          <h2 class="section-title">Частые вопросы</h2>
+          <div>
+            <h3>
+              <button type="button" aria-expanded="true" aria-controls="answer-0">
+                Во сколько открывается зоопарк?<svg
+                  width="22"
+                  height="22"
+                  viewBox="0 0 24 24"
+                  fill="none"
+                  aria-hidden="true"
+                  stroke="currentColor"
+                  stroke-width="1.8"
+                  stroke-linecap="round"
+                  stroke-linejoin="round"
+                >
+                  <path d="M4 12h16"></path>
+                </svg>
+              </button>
+            </h3>
+            <p id="answer-0">
+              Каждый день в 9:00, в том числе в выходные. Касса закрывается в 18:00, парк — в 19:00.
+            </p>
+          </div>
+          <div>
+            <h3>
+              <button type="button" aria-expanded="false" aria-controls="answer-1">
+                Где купить билет?<svg
+                  width="22"
+                  height="22"
+                  viewBox="0 0 24 24"
+                  fill="none"
+                  aria-hidden="true"
+                  stroke="currentColor"
+                  stroke-width="1.8"
+                  stroke-linecap="round"
+                  stroke-linejoin="round"
+                >
+                  <path d="M4 12h16m-8-8v16"></path>
+                </svg>
+              </button>
+            </h3>
+            <p hidden="" id="answer-1">
+              В кассе у главного входа. На сайте можно заранее посчитать стоимость прогулки для всей семьи.
+            </p>
+          </div>
+          <div>
+            <h3>
+              <button type="button" aria-expanded="false" aria-controls="answer-2">
+                Сколько времени займёт прогулка?<svg
+                  width="22"
+                  height="22"
+                  viewBox="0 0 24 24"
+                  fill="none"
+                  aria-hidden="true"
+                  stroke="currentColor"
+                  stroke-width="1.8"
+                  stroke-linecap="round"
+                  stroke-linejoin="round"
+                >
+                  <path d="M4 12h16m-8-8v16"></path>
+                </svg>
+              </button>
+            </h3>
+            <p hidden="" id="answer-2">
+              На круг вдоль озера заложите около двух часов. Если планируете зайти на занятие, добавьте ещё
+              час.
+            </p>
+          </div>
+          <div>
+            <h3>
+              <button type="button" aria-expanded="false" aria-controls="answer-3">
+                Нужен ли билет ребёнку до четырёх лет?<svg
+                  width="22"
+                  height="22"
+                  viewBox="0 0 24 24"
+                  fill="none"
+                  aria-hidden="true"
+                  stroke="currentColor"
+                  stroke-width="1.8"
+                  stroke-linecap="round"
+                  stroke-linejoin="round"
+                >
+                  <path d="M4 12h16m-8-8v16"></path>
+                </svg>
+              </button>
+            </h3>
+            <p hidden="" id="answer-3">Нет, достаточно показать в кассе документ с датой рождения.</p>
+          </div>
+          <div>
+            <h3>
+              <button type="button" aria-expanded="false" aria-controls="answer-4">
+                Что входит в стоимость билета?<svg
+                  width="22"
+                  height="22"
+                  viewBox="0 0 24 24"
+                  fill="none"
+                  aria-hidden="true"
+                  stroke="currentColor"
+                  stroke-width="1.8"
+                  stroke-linecap="round"
+                  stroke-linejoin="round"
+                >
+                  <path d="M4 12h16m-8-8v16"></path>
+                </svg>
+              </button>
+            </h3>
+            <p hidden="" id="answer-4">
+              Можно пройти во все открытые павильоны, посмотреть кормления и присоединиться к занятиям из
+              афиши.
+            </p>
+          </div>
+          <div>
+            <h3>
+              <button type="button" aria-expanded="false" aria-controls="answer-5">
+                Нужно ли записываться на кормления?<svg
+                  width="22"
+                  height="22"
+                  viewBox="0 0 24 24"
+                  fill="none"
+                  aria-hidden="true"
+                  stroke="currentColor"
+                  stroke-width="1.8"
+                  stroke-linecap="round"
+                  stroke-linejoin="round"
+                >
+                  <path d="M4 12h16m-8-8v16"></path>
+                </svg>
+              </button>
+            </h3>
+            <p hidden="" id="answer-5">
+              Нет. Приходите к вольеру за пять минут до начала и оставьте проход свободным.
+            </p>
+          </div>
+          <div>
+            <h3>
+              <button type="button" aria-expanded="false" aria-controls="answer-6">
+                Можно ли покормить животных самим?<svg
+                  width="22"
+                  height="22"
+                  viewBox="0 0 24 24"
+                  fill="none"
+                  aria-hidden="true"
+                  stroke="currentColor"
+                  stroke-width="1.8"
+                  stroke-linecap="round"
+                  stroke-linejoin="round"
+                >
+                  <path d="M4 12h16m-8-8v16"></path>
+                </svg>
+              </button>
+            </h3>
+            <p hidden="" id="answer-6">
+              Кормить животных могут только сотрудники. Принесённая с собой еда может навредить.
+            </p>
+          </div>
+          <div>
+            <h3>
+              <button type="button" aria-expanded="false" aria-controls="answer-7">
+                Есть ли удобный маршрут с коляской?<svg
+                  width="22"
+                  height="22"
+                  viewBox="0 0 24 24"
+                  fill="none"
+                  aria-hidden="true"
+                  stroke="currentColor"
+                  stroke-width="1.8"
+                  stroke-linecap="round"
+                  stroke-linejoin="round"
+                >
+                  <path d="M4 12h16m-8-8v16"></path>
+                </svg>
+              </button>
+            </h3>
+            <p hidden="" id="answer-7">
+              Главная дорожка вокруг пруда широкая и без ступеней. У площадки жирафа есть пологий подъём.
+            </p>
+          </div>
+          <div>
+            <h3>
+              <button type="button" aria-expanded="false" aria-controls="answer-8">
+                Где можно пообедать?<svg
+                  width="22"
+                  height="22"
+                  viewBox="0 0 24 24"
+                  fill="none"
+                  aria-hidden="true"
+                  stroke="currentColor"
+                  stroke-width="1.8"
+                  stroke-linecap="round"
+                  stroke-linejoin="round"
+                >
+                  <path d="M4 12h16m-8-8v16"></path>
+                </svg>
+              </button>
+            </h3>
+            <p hidden="" id="answer-8">
+              У пруда работает кафе. Для тех, кто взял перекус с собой, есть столики у домика юннатов.
+            </p>
+          </div>
+          <div>
+            <h3>
+              <button type="button" aria-expanded="false" aria-controls="answer-9">
+                Можно ли фотографировать?<svg
+                  width="22"
+                  height="22"
+                  viewBox="0 0 24 24"
+                  fill="none"
+                  aria-hidden="true"
+                  stroke="currentColor"
+                  stroke-width="1.8"
+                  stroke-linecap="round"
+                  stroke-linejoin="round"
+                >
+                  <path d="M4 12h16m-8-8v16"></path>
+                </svg>
+              </button>
+            </h3>
+            <p hidden="" id="answer-9">
+              Да, только отключите вспышку. Для организованной съёмки заранее напишите нам.
+            </p>
+          </div>
+          <div>
+            <h3>
+              <button type="button" aria-expanded="false" aria-controls="answer-10">
+                Куда обратиться, если я потерял вещь?<svg
+                  width="22"
+                  height="22"
+                  viewBox="0 0 24 24"
+                  fill="none"
+                  aria-hidden="true"
+                  stroke="currentColor"
+                  stroke-width="1.8"
+                  stroke-linecap="round"
+                  stroke-linejoin="round"
+                >
+                  <path d="M4 12h16m-8-8v16"></path>
+                </svg>
+              </button>
+            </h3>
+            <p hidden="" id="answer-10">
+              Уточните у кассира или напишите нам, когда и в какой части парка вы её оставили.
+            </p>
+          </div>
+          <div>
+            <h3>
+              <button type="button" aria-expanded="false" aria-controls="answer-11">
+                Как приехать с классом?<svg
+                  width="22"
+                  height="22"
+                  viewBox="0 0 24 24"
+                  fill="none"
+                  aria-hidden="true"
+                  stroke="currentColor"
+                  stroke-width="1.8"
+                  stroke-linecap="round"
+                  stroke-linejoin="round"
+                >
+                  <path d="M4 12h16m-8-8v16"></path>
+                </svg>
+              </button>
+            </h3>
+            <p hidden="" id="answer-11">
+              В форме укажите желаемый день, возраст детей и размер группы. Экскурсовод подберёт время для
+              прогулки.
+            </p>
+          </div>
+        </section>
+      </main>
+      <footer id="contacts">
+        <div class="wrap section footer-top">
+          <div>
+            <h2>Связь с нами</h2>
+            <p>
+              Собираетесь на экскурсию с классом или хотите узнать, где сегодня прячется Ириска? Напишите нам.
+            </p>
+            <ul>
+              <li>
+                <svg
+                  width="22"
+                  height="22"
+                  viewBox="0 0 24 24"
+                  fill="none"
+                  aria-hidden="true"
+                  stroke="currentColor"
+                  stroke-width="1.8"
+                  stroke-linecap="round"
+                  stroke-linejoin="round"
+                >
+                  <path
+                    d="M20 10c0 5-8 12-8 12S4 15 4 10a8 8 0 0 1 16 0 M15 10a3 3 0 1 1-6 0 3 3 0 0 1 6 0"
+                  ></path></svg
+                >г. Луговск, Озёрная аллея, 8
+              </li>
+              <li>
+                <svg
+                  width="22"
+                  height="22"
+                  viewBox="0 0 24 24"
+                  fill="none"
+                  aria-hidden="true"
+                  stroke="currentColor"
+                  stroke-width="1.8"
+                  stroke-linecap="round"
+                  stroke-linejoin="round"
+                >
+                  <path d="M22 12A10 10 0 1 1 2 12a10 10 0 1 1 20 0 M12 6v6l4 2"></path></svg
+                >Ежедневно с 9:00 до 19:00
+              </li>
+              <li>
+                <svg
+                  width="22"
+                  height="22"
+                  viewBox="0 0 24 24"
+                  fill="none"
+                  aria-hidden="true"
+                  stroke="currentColor"
+                  stroke-width="1.8"
+                  stroke-linecap="round"
+                  stroke-linejoin="round"
+                >
+                  <path d="M7 3 3 4c-2 1 0 8 5 13s11 6 12 4l1-4-5-3-2 2c-2-1-5-4-6-6l2-2z"></path></svg
+                >+7 (000) 123-45-67
+              </li>
+              <li>
+                <svg
+                  width="22"
+                  height="22"
+                  viewBox="0 0 24 24"
+                  fill="none"
+                  aria-hidden="true"
+                  stroke="currentColor"
+                  stroke-width="1.8"
+                  stroke-linecap="round"
+                  stroke-linejoin="round"
+                >
+                  <path d="M2 5h20v14H2z M2 5l10 8L22 5"></path></svg
+                >park@dikiy-bereg.example
+              </li>
+            </ul>
+          </div>
+          <form class="contact-form" novalidate="" aria-busy="false" inert="">
+            <div>
+              <label class="sr-only" for=":r0:name">Ваше имя</label
+              ><input
+                id=":r0:name"
+                name="name"
+                placeholder="Ваше имя"
+                required=""
+                type="text"
+                maxlength="80"
+                autocomplete="name"
+                aria-invalid="false"
+                value="">
+            </div>
+            <div>
+              <label class="sr-only" for=":r0:phone">Телефон</label
+              ><input
+                id=":r0:phone"
+                name="phone"
+                placeholder="Телефон"
+                required=""
+                type="tel"
+                maxlength="30"
+                autocomplete="tel"
+                aria-invalid="false"
+                value="">
+            </div>
+            <div>
+              <label class="sr-only" for=":r0:email">Электронная почта</label
+              ><input
+                id=":r0:email"
+                name="email"
+                placeholder="Электронная почта"
+                required=""
+                type="email"
+                maxlength="160"
+                autocomplete="email"
+                aria-invalid="false"
+                value="">
+            </div>
+            <div>
+              <label class="sr-only" for=":r0:message">Ваш комментарий</label
+              ><textarea
+                id=":r0:message"
+                name="message"
+                placeholder="Ваш комментарий"
+                required=""
+                maxlength="1500"
+                autocomplete="off"
+                aria-invalid="false"
+              ></textarea>
+            </div>
+            <input
+              type="text"
+              hidden=""
+              name="website"
+              tabindex="-1"
+              autocomplete="off"
+              aria-label="Оставьте пустым">
+            <div>
+              <label class="consent"
+                ><input type="checkbox" name="consent" required="" aria-invalid="false">Согласен на
+                обработку персональных данных для ответа на мой вопрос</label
+              >
+            </div>
+            <details>
+              <summary>Как используются данные</summary>
+              <p>
+                Черновик хранится в этом браузере до очистки или успешной отправки. Имя, телефон, почту и
+                текст получит владелец учебной формы в Formcarry. Для проверки используйте вымышленные данные.
+              </p>
+            </details>
+            <button type="submit" class="button">Отправить сообщение</button>
+          </form>
+        </div>
+        <div class="wrap footer-bottom">
+          <a class="logo" href="#top" aria-label="Зоопарк «Дикий берег», в начало"
+            ><svg aria-hidden="true" width="50" height="50" viewBox="0 0 56 56" fill="currentColor">
+              <g transform="rotate(-14 28 28)">
+                <ellipse cx="11" cy="23" rx="5" ry="7.6" transform="rotate(-25 11 23)"></ellipse>
+                <ellipse cx="22" cy="14" rx="5.2" ry="8" transform="rotate(-9 22 14)"></ellipse>
+                <ellipse cx="35" cy="14" rx="5.2" ry="8" transform="rotate(10 35 14)"></ellipse>
+                <ellipse cx="45" cy="24" rx="5" ry="7.6" transform="rotate(26 45 24)"></ellipse>
+                <path
+                  d="M28 24C36 24 38 31 43 36C50 45 41 52 32 48Q28 46 24 48C13 52 6 45 13 36C18 31 20 24 28 24"
+                ></path>
+              </g></svg
+            ><span>Дикий берег<small>Зоопарк</small></span></a
+          >
+          <p>Учебный проект. Зоопарк, его сотрудники, контакты, партнёры и отзывы вымышлены.</p>
+          <a class="text-link" href="#top">Наверх</a>
+        </div>
+      </footer>
+    </div>
+  </body>
+</html>

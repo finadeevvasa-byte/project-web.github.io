@@ -1,0 +1,139 @@
+<!doctype html>
+<html lang="ru">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Дикий берег · Макеты</title>
+    <style>
+      @font-face {
+        font-family: "Montserrat Variable";
+        font-style: normal;
+        font-display: swap;
+        font-weight: 100 900;
+        src: url(./fonts/montserrat-cyrillic-wght-normal.woff2) format("woff2-variations");
+        unicode-range: U+0301, U+0400-045F, U+0490-0491, U+04B0-04B1, U+2116;
+      }
+      @font-face {
+        font-family: "Montserrat Variable";
+        font-style: normal;
+        font-display: swap;
+        font-weight: 100 900;
+        src: url(./fonts/montserrat-latin-wght-normal.woff2) format("woff2-variations");
+        unicode-range:
+          U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329,
+          U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD;
+      }
+      * {
+        box-sizing: border-box;
+      }
+      body {
+        margin: 0;
+        font:
+          16px "Montserrat Variable",
+          sans-serif;
+        background: #e9ece5;
+        color: #163325;
+      }
+      header {
+        position: sticky;
+        top: 0;
+        z-index: 2;
+        padding: 18px 3%;
+        display: flex;
+        gap: 16px 30px;
+        align-items: center;
+        flex-wrap: wrap;
+        background: #173629;
+        color: white;
+      }
+      strong {
+        font-size: 19px;
+      }
+      nav {
+        display: flex;
+        gap: 6px;
+        flex-wrap: wrap;
+      }
+      button {
+        font: inherit;
+        font-weight: 550;
+        border: 0;
+        padding: 10px 14px;
+        background: none;
+        color: inherit;
+        cursor: pointer;
+        border-radius: 18px;
+        font-size: 14px;
+      }
+      button[aria-pressed="true"] {
+        background: #c2f279;
+        color: #173629;
+      }
+      main {
+        margin: 0 auto;
+        width: 96%;
+        max-width: 1500px;
+      }
+      p {
+        text-align: center;
+        margin: 14px auto;
+        font-weight: 550;
+        font-size: 14px;
+      }
+      #board {
+        margin: 0 auto;
+        overflow: hidden;
+        box-shadow: 0 6px 18px #273a2b24;
+      }
+      iframe {
+        display: block;
+        border: 0;
+        transform-origin: top left;
+        background: #faf9f3;
+      }
+    </style>
+  </head>
+  <body>
+    <header>
+      <strong>Дикий берег</strong>
+      <nav aria-label="Варианты макета">
+        <button type="button" data-file="page.html" data-w="1440" data-h="900">Страница</button
+        ><button type="button" data-file="page.html" data-w="390" data-h="844">Телефон</button
+        ><button type="button" data-file="menu.html" data-w="1440" data-h="900">Меню</button
+        ><button type="button" data-file="menu.html" data-w="390" data-h="844">Мобильное меню</button
+        ><button type="button" data-file="form.html" data-w="1440" data-h="900">Форма</button
+        ><button type="button" data-file="form.html" data-w="390" data-h="844">Форма на телефоне</button>
+      </nav>
+    </header>
+    <main>
+      <p id="info"></p>
+      <div id="board"><iframe title="Макет зоопарка"></iframe></div>
+    </main>
+    <script>
+      const buttons = document.querySelectorAll("button");
+      const board = document.getElementById("board");
+      const frame = document.querySelector("iframe");
+      const info = document.getElementById("info");
+      function resize() {
+        const width = Number(frame.width);
+        const height = Number(frame.height);
+        const scale = Math.min(1, document.querySelector("main").clientWidth / width);
+        frame.style.transform = "scale(" + scale + ")";
+        board.style.width = width * scale + "px";
+        board.style.height = height * scale + "px";
+      }
+      function change(button) {
+        for (const item of buttons) item.setAttribute("aria-pressed", String(item === button));
+        frame.width = button.dataset.w;
+        frame.height = button.dataset.h;
+        frame.src = button.dataset.file;
+        info.textContent =
+          frame.width + " × " + frame.height + " · Статичный макет · Прокрутка внутри экрана";
+        resize();
+      }
+      for (const button of buttons) button.addEventListener("click", () => change(button));
+      window.addEventListener("resize", resize);
+      change(buttons[0]);
+    </script>
+  </body>
+</html>
