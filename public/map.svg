@@ -1,0 +1,48 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 460">
+  <defs>
+    <g id="fir">
+      <path d="M0 0v-19" stroke="#785339" stroke-width="6" stroke-linecap="round"/>
+      <path d="M0-58l-16 30h6l-10 20h40L10-28h6Z" fill="#438657"/>
+      <path d="M0-58v50h20L10-28h6Z" fill="#256a47"/>
+    </g>
+    <g id="tree">
+      <path d="M0 0v-28" stroke="#885331" stroke-width="5" stroke-linecap="round"/>
+      <circle cy="-26" r="20" fill="#659b47"/>
+      <circle cx="-5" cy="-31" r="15" fill="#88b953"/>
+      <path d="M0-3v-18l-7-7m7 10 7-6" stroke="#755136" fill="none" stroke-width="3"/>
+    </g>
+    <g id="hut">
+      <path d="M-21 0v-30h42V0Z" fill="#ffdfaa"/>
+      <path d="M-29-27l29-23 29 23-4 5L0-41l-25 19Z" fill="#a14d26"/>
+      <path d="M-17-34 0-47l18 13 24-5-20-15Z" fill="#b45827"/>
+      <path d="M21 0l20-8v-25l-20 8Z" fill="#d69954"/>
+      <path d="M-3-49 18-56l27 20-22 9Z" fill="#e98136"/>
+      <path d="M-7 0v-18H6V0Z" fill="#704127"/>
+    </g>
+  </defs>
+  <rect width="640" height="460" fill="#cfe39c"/>
+  <path fill="#a6cf79" d="M-20 140Q125 58 208 130T410 90Q514 19 660 93V-5H-20ZM-5 300Q60 283 125 340T380 380Q540 293 645 366V480H-5Z"/>
+  <path fill="#e9d290" d="M387 99C415 42 535 31 564 98S562 210 477 179 341 158 387 99Z"/>
+  <path fill="#70b99d" d="M-15 390Q70 395 102 318T216 264Q271 267 317 199T388 154Q420 151 426 207T370 286Q318 326 237 307T135 362Q72 435-12 432Z"/>
+  <path fill="#89d4d3" d="M-15 395Q66 404 111 326T216 269Q269 273 322 203T392 160Q420 162 421 207T365 281Q318 319 237 301T130 355Q63 432-12 427Z"/>
+  <path d="M293 257q10 5 20 0t20 0m-9 14q10 5 20 0t20 0m-15-58q10 5 20 0t20 0m-220 78q10 5 20 0t20 0" stroke="#d3f8ed" stroke-width="4" fill="none"/>
+  <g stroke="#fff0ca" stroke-width="19" fill="none">
+    <path d="M318 480V351C129 347 41 240 82 148S240 49 310 87Q347 104 394 73C548-6 642 210 542 345Q473 424 318 351ZM310 87Q208 128 222 210Q242 243 264 247M351 292Q354 325 318 351M234 214Q160 174 68 208M432 224Q522 245 582 184"/>
+  </g>
+  <g transform="translate(215 263) rotate(-13)">
+    <rect width="32" height="74" fill="#b27949"/>
+    <path d="M0 7h32M0 17h32M0 27h32M0 37h32M0 47h32M0 57h32M0 67h32" stroke="#f1c384" stroke-width="7"/>
+    <path d="M0 0v74M32 0v74" stroke="#906138" stroke-width="4"/>
+  </g>
+  <use href="#fir" x="33" y="75"/><use href="#fir" x="65" y="94"/><use href="#tree" x="54" y="121"/>
+  <use href="#fir" x="120" y="65"/><use href="#tree" x="257" y="64"/><use href="#fir" x="212" y="48"/>
+  <use href="#tree" x="33" y="225"/><use href="#fir" x="44" y="210"/><use href="#fir" x="120" y="187"/>
+  <use href="#tree" x="185" y="179"/><use href="#hut" x="300" y="158"/><use href="#tree" x="343" y="143"/>
+  <use href="#tree" x="600" y="54"/><use href="#tree" x="622" y="84"/><use href="#tree" x="564" y="63"/>
+  <use href="#tree" x="404" y="135"/><use href="#tree" x="527" y="165"/>
+  <use href="#tree" x="420" y="314"/><use href="#tree" x="450" y="290"/><use href="#hut" x="496" y="255"/>
+  <use href="#fir" x="49" y="327"/><use href="#tree" x="18" y="356"/>
+  <use href="#tree" x="602" y="334"/><use href="#tree" x="575" y="388"/><use href="#fir" x="612" y="378"/>
+  <use href="#tree" x="175" y="410"/><use href="#tree" x="140" y="425"/><use href="#hut" x="253" y="415"/>
+  <use href="#tree" x="395" y="424"/><use href="#fir" x="423" y="439"/><use href="#tree" x="505" y="437"/>
+</svg>

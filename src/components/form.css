@@ -1,0 +1,42 @@
+.sr-only { position: absolute; width: 1px; height: 1px; padding: 0; overflow: hidden; clip-path: inset(50%); white-space: nowrap; }
+.contact-form, .success { display: grid; gap: 14px; }
+.contact-form input:not([type=checkbox],[hidden]), .contact-form textarea {
+  width: 100%;
+  display: block;
+  padding: 14px 16px;
+  border: 1px solid #53716080;
+  background: #ffffff48;
+  border-radius: 13px;
+  font-size: 1rem;
+}
+.contact-form input[hidden] { display: none; }
+.contact-form textarea { min-height: 104px; resize: vertical; }
+.contact-form ::placeholder { color: var(--muted); opacity: 1; }
+.consent { display: flex; gap: 10px; cursor: pointer; font-size: .875rem; line-height: 1.5; }
+.consent input { margin: 1px 0; accent-color: #508038; width: 20px; height: 20px; flex: none; }
+.contact-form details, .clear-form { font-size: .875rem; color: var(--muted); }
+.contact-form summary { cursor: pointer; width: fit-content; }
+.contact-form details p { margin-top: 6px; line-height: 1.4; }
+.contact-form .error { display: block; margin-top: 4px; color: #a22f1c; font-weight: 570; font-size: .875rem; }
+.contact-form [aria-invalid=true] { box-shadow: 0 0 0 1px #bb4228; }
+.spinner { width: 20px; height: 20px; border: 2px solid currentColor; border-right-color: transparent; border-radius: 50%; animation: spin .75s linear infinite; }
+@keyframes spin { to { transform: rotate(360deg); } }
+.success { justify-items: start; padding: 20px 0; }
+.popup {
+  --opacity: 0;
+  opacity: var(--opacity);
+  padding: 0;
+  width: min(92%, 510px);
+  max-height: 91dvh;
+  overscroll-behavior: contain;
+  border: 0;
+  border-radius: 26px;
+  background: var(--paper);
+  color: var(--green);
+}
+.popup::backdrop { background: #06130ec4; opacity: var(--opacity, .95); }
+.popup-body { position: relative; padding: clamp(22px, 5vw, 36px); display: grid; gap: 16px; }
+.popup-body h2 { font-size: clamp(1.55rem, 5.9vw, 2rem); padding-right: 34px; margin-bottom: 4px; }
+.popup-close { position: absolute; top: 12px; right: 12px; background: var(--paper); border: none; }
+.popup-body > img { width: 100%; height: clamp(190px, 34vh, 310px); object-fit: cover; object-position: 50% 34%; border-radius: 16px; }
+.location { display: flex; align-items: center; gap: 8px; font-weight: 600; }
